@@ -1,0 +1,11 @@
+# OS generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build and IDE folders
+node_modules/
+.vscode/
+.idea/
+.env
+*.log
