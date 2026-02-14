@@ -1,8 +1,17 @@
-# GitHub Sync Project
+﻿# GitHub Sync Project
 
-이 프로젝트는 Antigravity AI 어시스턴트와 함께 작업한 내용을 GitHub와 연동하기 위해 생성되었습니다.
+This repository provides a small helper script for committing and pushing changes to GitHub.
 
-## 연동 설정
-1. 원격 저장소 추가: `git remote add origin <GITHUB_URL>`
-2. 초기 푸시: `git push -u origin main`
-3. 자동 동기화: `sync.sh` 스크립트 활용
+## Setup
+1. Add a remote: `git remote add origin <GITHUB_URL>`
+2. First push (if needed): `git push -u origin main`
+
+## Usage
+- Basic sync: `./sync.sh "commit message"`
+- If message is omitted, a timestamp message is used.
+
+## Staging behavior
+- Default: stages tracked file changes only (`git add -u`)
+- Include new/untracked files: `STAGE_ALL=1 ./sync.sh "commit message"`
+
+This default is intentional to reduce accidental commits.
